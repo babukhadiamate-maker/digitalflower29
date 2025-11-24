@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang=“en”>
+<head>
+  <meta charset=“UTF-8” />
+  <meta name=“viewport” content=“width=device-width, initial-scale=1.0” />
+  <title>Pixel Flower</title>
+  <style>
+    body {
+      margin: 0;
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    img {
+      image-rendering: pixelated;
+    }
+      .container {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .text {
+      margin-top: 20px;
+      color: #fff;
+      font-family: monospace;
+      font-size: 20px;
+      animation: fade 3s infinite alternate;
+    }
+    @keyframes fade {
+      0% { opacity: 0.3; }
+      100% { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class=“container”>
+    <img src=“https://i.imgur.com/0Z8FQwW.gif” alt=“pixel flower” />
+    <div class=“text”>This flower is from you, Matthew.</div>
+  </div>
+</body>
+</html>
